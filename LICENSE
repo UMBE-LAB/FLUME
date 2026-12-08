@@ -1,21 +1,311 @@
-MIT License
+ACADEMIC RESEARCH AND TEACHING LICENSE
+Version 1.0 — December 8, 2026
 
-Copyright (c) 2026 The FLUME authors
+Copyright (c) 2026 UMBE-LAB.
+All rights reserved except as expressly granted below.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. DEFINITIONS
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+“Software” means the source code, object code, scripts, configuration
+files, and accompanying documentation that the copyright holder expressly
+makes available under this License, including covered portions incorporated
+into modifications or derivative works.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+“Licensor” means the copyright holder or copyright holders authorized to
+offer the Software under this License.
+
+“You” means an individual or institution exercising rights under this
+License.
+
+“Eligible Institution” means an accredited university or college, or a
+nonprofit educational institution recognized under applicable law, whose
+primary mission includes academic research or formal education.
+
+“Eligible User” means:
+(a) an Eligible Institution; or
+(b) a faculty member, researcher, employee, visiting scholar, or enrolled
+    student of an Eligible Institution, acting within their academic role
+    at that institution.
+
+An individual’s academic affiliation does not make work performed for a
+company, consultancy, commercial sponsor, or other outside client eligible.
+
+“Permitted Purpose” means noncommercial academic research, scholarly
+verification and reproducibility, coursework, thesis or dissertation work,
+or teaching conducted by Eligible Users through an Eligible Institution.
+
+“Commercial Purpose” means use directed toward commercial advantage,
+monetary compensation for services or deliverables, or the development,
+evaluation, operation, or improvement of a commercial product, process,
+or service. Section 4 provides specific exclusions.
+
+2. ACCEPTANCE AND SCOPE
+
+By exercising permissions granted by this License, You accept its terms.
+
+If You do not accept these terms, this License grants You no permission
+to use, copy, modify, or distribute the Software.
+
+This License does not restrict rights You have independently under
+applicable law, including applicable fair dealing or fair use rights.
+It also does not withdraw permissions independently granted under
+applicable repository-hosting terms.
+
+3. LIMITED LICENSE GRANT
+
+Subject to compliance with this License, the Licensor grants You a
+worldwide, royalty-free, nonexclusive license under the Licensor’s
+copyrights to:
+
+(a) install, execute, and reproduce the Software solely for a Permitted
+    Purpose;
+(b) study, adapt, and modify the Software, and create derivative works,
+    solely for a Permitted Purpose; and
+(c) share original or modified copies as provided in Section 6.
+
+Both the user and the purpose must qualify. Nonprofit status, academic
+affiliation, public funding, or publication of results does not by itself
+make a use permissible.
+
+No rights for a Commercial Purpose are granted.
+
+4. PROHIBITED USES
+
+Without a separate written license from the Licensor, You must not use,
+modify, reproduce, distribute, or make the Software available:
+
+(a) for the business activities or internal operations of a commercial
+    entity, including a company, consultancy, startup, or university
+    spin-off;
+
+(b) to provide paid consulting, contract research, engineering analysis,
+    design services, testing, certification, or other services or
+    deliverables to an outside client;
+
+(c) to develop, evaluate, validate, optimize, manufacture, market, support,
+    or operate a commercial product, process, or service;
+
+(d) as part of a commercial application, hosted service, software-as-a-
+    service offering, paid application programming interface, or other
+    commercial computing service;
+
+(e) for research commissioned by, performed on behalf of, or directed
+    toward the business objectives of a commercial entity;
+
+(f) in a sponsored project that gives a commercial entity project-specific
+    rights to Software-based deliverables, confidential results,
+    preferential access, or preferential commercialization rights;
+
+(g) to train, fine-tune, validate, or evaluate a model intended for a
+    Commercial Purpose, or to generate training data for that purpose;
+
+(h) to sell, rent, sublicense, or otherwise commercially exploit the
+    Software or access to it; or
+
+(i) for any purpose outside the Permitted Purpose, even if no fee is
+    charged.
+
+These restrictions apply equally to original and modified versions.
+Providing services without charge does not make an otherwise commercial
+activity permissible.
+
+5. ACADEMIC FUNDING AND ORDINARY EDUCATIONAL ACTIVITIES
+
+The following do not, by themselves, constitute a Commercial Purpose:
+
+(a) ordinary academic salaries, stipends, scholarships, or student support;
+(b) ordinary tuition and enrollment fees charged by an Eligible Institution;
+(c) public or charitable research grants supporting a Permitted Purpose;
+(d) publication in scholarly journals, books, theses, or conference
+    proceedings, including publications sold by academic publishers; or
+(e) unrestricted donations, including donations from companies, where
+    the donor receives no project-specific deliverables, control,
+    preferential access, or commercialization rights.
+
+These allowances do not override Section 4.
+
+Publication of research results does not make an otherwise prohibited
+project permissible. General scientific usefulness to industry does not,
+by itself, make independent academic research commercial.
+
+6. COPYING, MODIFICATION, AND REDISTRIBUTION
+
+You may share original or modified copies for a Permitted Purpose only
+if You:
+
+(a) include this License in full;
+(b) preserve existing copyright, attribution, and license notices;
+(c) clearly identify substantial modifications and identify the modified
+    version as distinct from the original;
+(d) make covered portions of the Software and Your modifications to
+    those portions available under this same License;
+(e) impose no additional terms that remove or weaken this License’s
+    restrictions; and
+(f) charge no license fee or access fee for the Software.
+
+Public source-code repositories and academic archives may be used to
+share covered copies under these conditions. Public availability grants
+no permission to use the Software outside this License.
+
+Each recipient must independently qualify for and comply with this
+License. Recipients receive permissions directly from the Licensor;
+You have no authority to grant broader permissions.
+
+If You distribute executable or object-code versions, You must also
+provide the corresponding source code for the covered Software and Your
+modifications, or a working link from which recipients can obtain it
+without charge.
+
+Mere aggregation with independent works does not subject those works to
+this License. No aggregation or combination grants broader rights in
+the Software.
+
+7. SHARED COMPUTING AND HOSTED ACCESS
+
+You may run the Software on institutional computing facilities or
+third-party infrastructure solely to support a Permitted Purpose.
+
+Infrastructure providers may store or execute copies only as necessary
+to provide infrastructure services on Your behalf. They receive no
+permission under this License to use the Software independently.
+
+Any interactive service You operate that provides access to the
+Software must restrict such access to Eligible Users for Permitted
+Purposes. General public access to source code under Section 6 does
+not authorize an unrestricted public computing service.
+
+8. RESEARCH OUTPUTS
+
+You retain any rights You independently hold in original research
+findings, publications, figures, and numerical results generated through
+permitted use.
+
+Such outputs do not become subject to this License merely because the
+Software generated them. Any Software code or other protected Software
+material included in an output remains subject to this License.
+
+This License does not grant rights in third-party input data or materials.
+
+You must not use the Software to generate outputs or models for a
+Commercial Purpose prohibited by Section 4. This License does not impose
+a general restriction on independent third parties’ subsequent use of
+published scientific facts.
+
+9. ATTRIBUTION AND PUBLICATIONS
+
+You must preserve copyright and attribution notices in copies of the
+Software.
+
+In scholarly publications or teaching materials substantially relying
+on the Software, You must acknowledge the Software by name and identify
+the version or repository URL where reasonably practicable.
+
+Any request in the documentation to cite a particular paper is a
+scholarly citation request, unless expressly incorporated into this
+License by a written amendment agreed with You.
+
+No authorship, endorsement, or approval by the Licensor may be implied.
+
+10. OWNERSHIP, PATENTS, AND THIRD-PARTY MATERIALS
+
+The Software is licensed, not sold. Ownership remains with its respective
+rights holders.
+
+You retain ownership of Your original contributions, subject to the
+rights in the underlying Software and the distribution conditions in
+this License. This License does not assign Your contributions to the
+Licensor.
+
+No trademark rights are granted, except the limited use necessary for
+accurate identification and attribution.
+
+To the extent the Licensor controls patent claims necessarily infringed
+by exercising the permissions expressly granted in Section 3, the
+Licensor grants a nonexclusive, royalty-free patent license for those
+permitted activities only. No other patent rights are granted.
+
+Separately identified third-party components remain governed by their
+own licenses. This License does not replace or restrict permissions
+granted independently by their rights holders.
+
+11. NO WARRANTY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS
+PROVIDED “AS IS” AND “AS AVAILABLE,” WITHOUT WARRANTIES OR CONDITIONS
+OF ANY KIND, EXPRESS, IMPLIED, OR STATUTORY, INCLUDING MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, TITLE, AND NON-INFRINGEMENT.
+
+THE LICENSOR DOES NOT WARRANT THAT THE SOFTWARE WILL BE ERROR-FREE,
+SECURE, UNINTERRUPTED, OR SUITABLE FOR ANY PARTICULAR ANALYSIS OR DECISION.
+
+YOU ARE RESPONSIBLE FOR INDEPENDENTLY VERIFYING RESULTS AND DETERMINING
+THE SUITABILITY OF THE SOFTWARE FOR YOUR PERMITTED ACTIVITIES.
+
+12. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR AND
+CONTRIBUTORS WILL NOT BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES ARISING FROM OR RELATED
+TO THE SOFTWARE OR THIS LICENSE, INCLUDING LOSS OF DATA, PROFITS,
+BUSINESS, OR RESEARCH, HOWEVER CAUSED AND UNDER ANY THEORY OF LIABILITY,
+EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+THIS SECTION DOES NOT EXCLUDE LIABILITY THAT CANNOT LAWFULLY BE EXCLUDED.
+
+13. TERM AND TERMINATION
+
+This License continues for the duration of the applicable copyright
+unless terminated under this section.
+
+Your permissions terminate automatically if You breach this License or
+cease to satisfy its eligibility requirements.
+
+Following termination, You must stop activities requiring permission
+under this License and delete or destroy copies under Your control,
+except copies retained solely to comply with applicable law. Such
+retained copies must not be used for any other purpose.
+
+Reinstatement requires written authorization from the Licensor.
+
+Termination of Your permissions does not automatically terminate the
+permissions of recipients who independently comply with this License.
+
+Sections concerning ownership, research-output scope, disclaimers,
+liability, termination consequences, and interpretation survive
+termination to the extent applicable.
+
+14. SEPARATE PERMISSIONS AND PRIOR LICENSES
+
+Activities outside this License require a separate written license
+signed by an authorized Licensor before those activities begin.
+
+The Licensor may, at its discretion, offer different terms separately.
+You have no entitlement to additional permissions.
+
+An exception granted to one person or project does not grant an exception
+to any other person or project.
+
+This License does not revoke or narrow rights already validly granted
+under another license. It applies only to material validly offered under
+these terms.
+
+15. GOVERNING LAW AND GENERAL TERMS
+
+This License is governed by the laws of Quebec and the applicable
+federal laws of Canada, excluding conflict-of-laws rules, subject to
+mandatory applicable law.
+
+If any provision is unenforceable, it will be enforced to the maximum
+extent permitted, and the remaining provisions will remain effective.
+
+Failure to enforce a provision is not a waiver of that provision.
+
+This License constitutes the complete terms for the permissions it
+grants, except for separate written agreements signed by the relevant
+parties.
+
+No later version of this License applies automatically. A change to the
+repository’s license notice does not by itself amend the terms governing
+copies previously received.
+
+END OF LICENSE
