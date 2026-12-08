@@ -102,3 +102,16 @@ If you find this work useful, please cite:
   url={https://arxiv.org/abs/2503.19708},
 }
 ```
+## License
+
+This software is available only for noncommercial academic research and teaching by eligible academic users.
+
+Commercial use, paid consulting, commercial product development, and research performed for commercial sponsors are prohibited
+under this license.
+
+See [LICENSE](LICENSE) for the complete terms.
+
+## Contact
+
+Liangzhu Leon Wang, Concordia University: leon.wang@concordia.ca
+
