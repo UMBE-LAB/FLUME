@@ -13,5 +13,18 @@ morphologies*, Shaoxiang Qin, Theodore Potsis, Dongxue Zhan, Xue Liu, Ted Statho
 Liangzhu Leon Wang. [arXiv:2503.19708](https://arxiv.org/abs/2503.19708)
 
 Developed and maintained by [UMBE Lab](https://github.com/UMBE-LAB), Concordia University,
-Montreal, Canada. Licensed under
-[Apache 2.0](LICENSE).
+Montreal, Canada. 
+
+## License
+
+This software is available only for noncommercial academic research and teaching by eligible academic users.
+
+Commercial use, paid consulting, commercial product development, and research performed for commercial sponsors are prohibited
+under this license.
+
+See [LICENSE](LICENSE) for the complete terms.
+
+## Contact
+
+Liangzhu Leon Wang, Concordia University: leon.wang@concordia.ca
+
