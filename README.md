@@ -1,5 +1,7 @@
 # FLUME — web demo
 
+This branch holds the built web demo only. **The FLUME code is in the [`flume-code`](https://github.com/UMBE-LAB/FLUME/tree/flume-code) branch.**
+
 Web demo for **FLUME** (Fast Localized Urban Microclimate Emulator). Pick a city, a height,
 a wind direction and a speed, and FLUME predicts the wind field around the buildings. It
 runs entirely in your browser on your own GPU (WebGPU); no data leaves your machine.
@@ -11,5 +13,5 @@ morphologies*, Shaoxiang Qin, Theodore Potsis, Dongxue Zhan, Xue Liu, Ted Statho
 Liangzhu Leon Wang. [arXiv:2503.19708](https://arxiv.org/abs/2503.19708)
 
 Developed and maintained by [UMBE Lab](https://github.com/UMBE-LAB), Concordia University,
-Montreal, Canada. This repository holds the built site only. Licensed under
+Montreal, Canada. Licensed under
 [Apache 2.0](LICENSE).
