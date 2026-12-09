@@ -74,7 +74,7 @@ def load_checkpoint(path, device):
     """Model of a checkpoint written by train.py, in evaluation mode, and the feature settings it was trained with."""
     if not path.exists():
         raise SystemExit(f"{path} not found: train the model first with train.py")
-    checkpoint = torch.load(path, map_location="cpu", weights_only=True)
+    checkpoint = torch.load(path, map_location="cpu")
     model = build_model(checkpoint["model_config"]).to(device)
     model.load_state_dict(checkpoint["model_state"], strict=True)
     return model.eval(), checkpoint["feature_settings"]
